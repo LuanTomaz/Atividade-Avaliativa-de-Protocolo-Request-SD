@@ -1,0 +1,13 @@
+{
+  "name": "protocolo-request-reply",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exemplo didático do protocolo Request-Reply com sockets TCP.",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
